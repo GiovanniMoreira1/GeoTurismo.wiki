@@ -1,6 +1,4 @@
-# GeoTurismo
-
-## 1. Descrição do Projeto
+# 1. Descrição do Projeto
 
 ### 1.1. Qual problema ou necessidade o produto busca resolver?
 
@@ -44,7 +42,7 @@ O principal diferencial do nosso aplicativo reside em sua abordagem **curadoria 
 
   * Comunidade e Interação: O aplicativo fomenta uma comunidade ativa entre moradores e turistas, onde o compartilhamento de experiências e a troca de informações são incentivados através de avaliações, comentários e a possibilidade de adicionar novos pontos.
 
-### 2. Detalhes Técnicos
+# 2. Detalhes Técnicos
 
 #### Para suportar as funcionalidades descritas, o aplicativo fará uso das seguintes tecnologias e conceitos:
 
@@ -58,7 +56,7 @@ O principal diferencial do nosso aplicativo reside em sua abordagem **curadoria 
 
   * Backend Escalável: Um backend robusto e escalável será necessário para gerenciar o banco de dados de pontos de interesse, autenticação de usuários, e processamento de avaliações e comentários.
 
-## 3. Integrantes: 
+# 3. Integrantes: 
 
 
 | Nome  | R.A |
