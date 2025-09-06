@@ -10,5 +10,5 @@ O sistema deve estar disponível para uso **99,5% do tempo**, excluindo janelas 
 ### 🔧 RNF04 - Privacidade
 O sistema **não deve compartilhar publicamente informações privadas dos usuários** (como e-mail ou localização exata em tempo real) sem consentimento explícito.
 
-### 🔧 NF05 - Compatibilidade
+### 🔧 RNF05 - Compatibilidade
 O aplicativo móvel deve ser compatível com as **duas últimas versões dos sistemas operacionais Android e iOS**.
