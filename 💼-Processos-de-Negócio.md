@@ -1,5 +1,3 @@
-# 📌 Processos de Negócio
-
 ## 💼 Processo: Criar Local  
 <div align="center">
   <img width="900" height="393" alt="Processo Criar Local" src="https://github.com/user-attachments/assets/37feff3e-c15b-42bb-9bab-f0dec84ceb06" />
@@ -26,8 +24,6 @@
   <img width="900" height="433" alt="Processo Pesquisa Local e Cadastrar Categoria" src="https://github.com/user-attachments/assets/594d85e9-587e-4eeb-a36f-5ebeacf37ebd" />
 </div>
 
----
-
 # 🔗 Relacionamentos
 
 ## 🔄 Processo Vs Casos de Uso
@@ -44,7 +40,7 @@
 
 ---
 
-## 📏 Processo Vs Regras de Negócio
+## ✅ Processo Vs Regras de Negócio
 <div align="center">
 
 | **Processo**                                   | **Regras de Negócio** |
